@@ -1,3 +1,11 @@
+
+# ----------------------------------------------- N O T I C E ------------------------------------------------------
+
+# Amazon keep changing their HTML which may mess up with this code. I'll try to update as much as possible
+
+# ------------------------------------------------------------------------------------------------------------------
+
+
 import os
 from bs4 import BeautifulSoup
 import requests
