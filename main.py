@@ -33,10 +33,10 @@ amazon_webpage = response.text
 
 soup = BeautifulSoup(amazon_webpage,"html.parser")
 
-box = soup.find(name="div", class_="a-box-inner")
+# box = soup.find(name="div", class_="a-spacing-top-mini")
 
-price = box.find(class_ = "a-price-whole")
-price_decimal = box.find(class_ = "a-price-fraction")
+price = soup.find(class_ = "a-price-whole")
+price_decimal = soup.find(class_ = "a-price-fraction")
 
 full_price = price.getText() + price_decimal.getText()
 print(f"${full_price}")
